@@ -9,7 +9,7 @@ https://judo0179.tistory.com/70?category=349244
 
 ## 쿠버네티스 디플로이먼트(Deployment)
 ### 디플로이먼트의 사전적 정의
-전개, 배치
+전개, 배치, **배포**
 ### 디플로이먼트란
 쿠버네티스에서 일반적인 상태가 없는(stateless)앱을 배포할때 사용하는 가장 기본적인 컨트롤러.   
 https://arisu1000.tistory.com/27833
